@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "recipe-retrosynthesis"
+version = "1.0.1"
+description = "Learning to Rank Complete Precursor Sets for Inorganic Retrosynthesis"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24,<3", "pandas>=2,<3", "pymatgen>=2024.1", "torch>=2.7,<3"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.8"]
+
+[project.scripts]
+recipe = "recipe.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

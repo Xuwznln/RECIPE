@@ -1,0 +1,7 @@
+# Python 3.11; tested with the PyTorch CUDA 12.6 build on A100.
+# Install the appropriate PyTorch wheel for your system before this file.
+torch==2.7.1
+numpy==2.2.6
+pandas==2.2.3
+pymatgen==2025.5.2
+scipy==1.15.2

@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use RECIPE, please cite our NeurIPS 2026 paper."
+title: "RECIPE: Learning to Rank Complete Precursor Sets for Inorganic Retrosynthesis"
+type: software
+version: 1.0.1
+license: MIT
+repository-code: "https://github.com/Xuwznln/RECIPE"
+authors: &paper_authors
+  - family-names: Gao
+    given-names: Jing
+  - family-names: Zeng
+    given-names: Kaipeng
+  - family-names: Xia
+    given-names: Fuyuan
+  - family-names: Ma
+    given-names: Jian
+  - family-names: Li
+    given-names: Yufeng
+  - family-names: Li
+    given-names: Qifeng
+  - family-names: Yao
+    given-names: Lin
+  - family-names: Yan
+    given-names: Junchi
+preferred-citation:
+  type: conference-paper
+  title: "RECIPE: Learning to Rank Complete Precursor Sets for Inorganic Retrosynthesis"
+  authors: *paper_authors
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  url: "https://openreview.net/forum?id=tNsRvxgwYk"

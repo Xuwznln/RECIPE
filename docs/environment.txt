@@ -1,0 +1,8 @@
+3.11.0 (main, Mar  1 2023, 18:26:19) [GCC 11.2.0]
+NVIDIA A100-SXM4-80GB
+CUDA runtime: 12.6
+torch==2.7.1+cu126
+numpy==2.2.6
+pandas==2.2.3
+pymatgen==2025.5.2
+scipy==1.15.2
